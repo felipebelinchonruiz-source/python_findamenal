@@ -15,3 +15,8 @@ print(result)
 
 result = num2 // num1;
 print("the // operation result is" + str(result))
+resut=num2%num1
+print("the mdulus is",result)
+
+
+

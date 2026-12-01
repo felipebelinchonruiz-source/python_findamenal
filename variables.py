@@ -19,4 +19,12 @@ is_running = True
 type = type(is_running)
 variable_type = type(is_running)
 print(variable_type)
-print(type)
+is_running = False
+print(type(is_running)
+
+
+      #** eponent operator
+      num1=2
+      num2=4
+      result=num2**num1
+      print(result)
