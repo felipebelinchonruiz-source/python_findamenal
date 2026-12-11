@@ -1,0 +1,20 @@
+# conclusion: el resto de los numeris pares es 0
+print(3 % 2)
+print(7 % 2)
+print(2 % 2)
+print(4 % 2)
+
+
+# crea un programa que nos extrae todos los numeros pares
+# de una serie de numeros enteros
+print(1 % 2)
+print(2 % 2)
+print(3 % 2)
+print(4 % 2)
+print(5 % 2)
+print("numeros pares del 1 al 100")
+for i in range(1, 101):
+    if i % 2 == 0:
+        print(i)
+         
+def evenumbers(n) :
