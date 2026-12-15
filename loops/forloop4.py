@@ -17,4 +17,10 @@ for i in range(1, 101):
     if i % 2 == 0:
         print(i)
          
-def evenumbers(n) :
+def evenNumbers(n):
+    for i in range(n):
+        if i % 2 == 0:
+            print(i)
+
+evenNumbers(20)
+evenNumbers(50)
